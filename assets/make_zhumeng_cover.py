@@ -133,7 +133,10 @@ def render(W, H):
     tag2_font = font(SANS_BOLD, 30 * s)
     draw.text((68*s, 570*s), SUBTAG, font=tag2_font, fill=SOFT)
     tb = draw.textbbox((0, 0), SUBTAG, font=tag2_font)
-    heart(68*s + (tb[2]-tb[0]) + 34*s, 588*s, 2.4*s, ACCENT)
+    # heart: smaller (2.4 -> 1.6) and centered on the sub-tag line (588 -> 593),
+    # so it sits next to "for the dream" without touching the CN tagline above
+    # (heart top ~574.6 vs tagline bottom ~564 at s=1).
+    heart(68*s + (tb[2]-tb[0]) + 30*s, 593*s, 1.6*s, ACCENT)
 
     # ---- triptych motif: 2 dividers => 3 equal panels over the hero ----
     for k in range(1, 3):
