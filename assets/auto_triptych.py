@@ -87,8 +87,13 @@ def generate_triptych(video_path, output_path):
             inset = 2
             ix, iy = bx + inset, by + inset
             iw, ih = bw - 2 * inset, bh - 2 * inset
-            crop_w = (iw // 16) * 16
-            crop_h = crop_w * 1080 // 640
+            if iw * 1080 > ih * 640:
+                # content wider than panel: derive width from height (same as portrait branch)
+                crop_w = (ih * 640 // 1080 // 16) * 16
+                crop_h = crop_w * 1080 // 640
+            else:
+                crop_w = (iw // 16) * 16
+                crop_h = crop_w * 1080 // 640
             crop_x = ix + (iw - crop_w) // 2
             crop_y = iy + (ih - crop_h) // 2
         else:
@@ -142,6 +147,7 @@ def generate_triptych(video_path, output_path):
 DEDICATED_COVER = {
     "f8b5b4aa4abcdce1dbc2d2bcbe856d2257971e67f690c5434e1e54f8068c4d3d": ("make_zhiai_cover.py", "/tmp/zhiai_title_card_1080.png"),
     "2fd494ba4e4b3173ce1d3a250ed263aaa31446909f32cdd002d3647abd1f5b57": ("make_chulian_cover.py", "/tmp/chulian_title_card_1080.png"),
+    "seg2_source_esrgan2x": ("make_xindong_cover.py", "/tmp/xindong_title_card_1080.png"),
 }
 
 
