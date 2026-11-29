@@ -150,6 +150,7 @@ DEDICATED_COVER = {
     "seg2_source_esrgan2x": ("make_xindong_cover.py", "/tmp/xindong_title_card_1080.png"),
     "seg6_source_esrgan2x": ("make_anlian_cover.py", "/tmp/anlian_title_card_1080.png"),
     "seg7_source_esrgan2x": ("make_relian_cover.py", "/tmp/relian_title_card_1080.png"),
+    "seg8_source_esrgan2x": ("make_chilian_cover.py", "/tmp/chilian_title_card_1080.png"),
 }
 
 
