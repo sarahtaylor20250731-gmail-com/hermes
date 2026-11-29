@@ -148,6 +148,7 @@ DEDICATED_COVER = {
     "f8b5b4aa4abcdce1dbc2d2bcbe856d2257971e67f690c5434e1e54f8068c4d3d": ("make_zhiai_cover.py", "/tmp/zhiai_title_card_1080.png"),
     "2fd494ba4e4b3173ce1d3a250ed263aaa31446909f32cdd002d3647abd1f5b57": ("make_chulian_cover.py", "/tmp/chulian_title_card_1080.png"),
     "seg2_source_esrgan2x": ("make_xindong_cover.py", "/tmp/xindong_title_card_1080.png"),
+    "seg6_source_esrgan2x": ("make_anlian_cover.py", "/tmp/anlian_title_card_1080.png"),
 }
 
 
